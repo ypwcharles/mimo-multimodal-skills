@@ -1,3 +1,5 @@
+
+
 # MiMo Agent Skill
 
 [中文版](./README_zh.md)
@@ -79,8 +81,8 @@ Convert text to speech with preset voices, custom voice design, or voice cloning
 ### Step 1: Clone and build
 
 ```bash
-git clone https://github.com/<your-org>/mimo-multimodal.git
-cd mimo-multimodal/mcp-server
+git clone https://github.com/<your-org>/mimo-agent-skill.git
+cd mimo-agent-skill/mcp-server
 npm install
 npm run build
 ```
@@ -205,7 +207,7 @@ Official documentation: [platform.xiaomimimo.com/docs](https://platform.xiaomimi
 ## Project Structure
 
 ```
-mimo-multimodal/
+mimo-agent-skill/
 ├── README.md / README_zh.md
 ├── LICENSE
 ├── docs/
